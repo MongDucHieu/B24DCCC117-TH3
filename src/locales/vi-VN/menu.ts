@@ -8,4 +8,11 @@ export default {
 
 	'menu.DanhMuc': 'Danh mục',
 	'menu.DanhMuc.ChucVu': 'Chức vụ',
+
+	'menu.DatLich': 'Đặt lịch',
+	'menu.DatLich.NhanVien': 'Nhân viên',
+	'menu.DatLich.DichVu': 'Dịch vụ',
+	'menu.DatLich.LichHen': 'Lịch hẹn',
+	'menu.DatLich.DanhGia': 'Đánh giá',
+	'menu.DatLich.ThongKe': 'Thống kê',
 };

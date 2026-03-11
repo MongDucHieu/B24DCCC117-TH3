@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -35,6 +35,40 @@
 		name: 'RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
+	},
+
+	// DAT LICH - QUAN LY DICH VU
+	{
+		name: 'DatLich',
+		path: '/dat-lich',
+		icon: 'CalendarOutlined',
+		routes: [
+			{
+				name: 'NhanVien',
+				path: 'nhan-vien',
+				component: './DatLich/NhanVien',
+			},
+			{
+				name: 'DichVu',
+				path: 'dich-vu',
+				component: './DatLich/DichVu',
+			},
+			{
+				name: 'LichHen',
+				path: 'lich-hen',
+				component: './DatLich/LichHen',
+			},
+			{
+				name: 'DanhGia',
+				path: 'danh-gia',
+				component: './DatLich/DanhGia',
+			},
+			{
+				name: 'ThongKe',
+				path: 'thong-ke',
+				component: './DatLich/ThongKe',
+			},
+		],
 	},
 
 	// DANH MUC HE THONG
